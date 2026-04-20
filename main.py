@@ -1262,4 +1262,4 @@ async def on_command_error(ctx, error):
 
     await channel.send(f"``{error_message}``")
         
-bot.run('YOUR_DISCORD_TOKEN') # Replace With Your Token
+bot.run(MTQ5NTY1NDI0MDU5MTQxMzM2MQ.G3Se7X.NCDL2Wc2EfYUd16v9Lt5G9zSw4v8hMDTtVf4bQ) # Replace With Your Token
